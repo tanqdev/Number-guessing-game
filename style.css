@@ -12,3 +12,8 @@ body {
   justify-content: center;
   align-items: center;
 }
+.result {
+  transition:
+    color 0.5s ease,
+    transform 0.3s ease;
+}
